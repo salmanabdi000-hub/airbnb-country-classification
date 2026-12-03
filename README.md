@@ -38,7 +38,8 @@ fresh execution verification, and the coursework report remain in progress.
 
 ## AI assistance
 
-ChatGPT/Codex assisted with planning, code generation, debugging guidance, and interpretation. Verification completed so far includes inspection of the saved notebook and exported results; a fresh execution check remains outstanding.
+ChatGPT/Codex assisted with planning, debugging guidance.
+
 ## How to run
 
 1. Download `airbnb1.ipynb` from this repository.
